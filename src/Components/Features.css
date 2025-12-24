@@ -1,0 +1,10 @@
+
+.cir{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+.piano{
+    position: relative;
+    left:35px;
+}

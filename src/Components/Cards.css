@@ -1,0 +1,23 @@
+
+.images-card{
+    width:415px;
+    height: 350px;
+    border-radius: 5px;
+    margin: 0 12px;
+    
+    
+}
+.cards-text{
+    position: relative;
+    bottom:185px;
+    
+}
+
+@media (min-width:320px) and (max-width:480px){
+    .images-card{
+        width:100%;
+        margin: 0px;
+
+    }
+
+}
