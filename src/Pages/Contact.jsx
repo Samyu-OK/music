@@ -61,7 +61,7 @@ export default function Contact() {
 
   try{
       await axios.post("http://localhost:4000/userdetails",apply);
-      alert("Data sended to Db Successfully.")
+      alert("Data sent to Database Successfully.")
     }
     catch(err){
       if(err){
